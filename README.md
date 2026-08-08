@@ -14,8 +14,8 @@ Solutions are categorized strictly by architectural topic. Every `.c` file inclu
 ## 👥 The Engineers & Daily Attendance
 This is a strict, co-op daily tracker. Click our names below to view our individual commit histories (our daily attendance).
 
-*   **[Mohan Sudhandhiram M](https://github.com/YOUR_USERNAME/core-c-daily/commits?author=mohansudhandhiram-2k07)** 
-*   **[Naveen Prasath E](https://github.com/NAVEENS_USERNAME/core-c-daily/commits?author=naveenprasathe2025ece-debug)**
+*   **[Mohan Sudhandhiram M](https://github.com/mohansudhandhiram-2k07/core-c-daily/commits?author=mohansudhandhiram-2k07)** 
+*   **[Naveen Prasath E](https://github.com/naveenprasathe2025ece-debug/core-c-daily/commits?author=naveenprasathe2025ece-debug)**
 
 *(Recruiters: Verify our consistency by checking the commit timestamps in the links above. We maintain a daily strict push schedule).*
 ```text

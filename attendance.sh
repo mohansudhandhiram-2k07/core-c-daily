@@ -10,7 +10,7 @@ DATE=$(date +'%Y-%m-%d')
 read -p "Enter core C topics covered today (e.g., bitwise, pointers): " TOPICS
 
 git add .
-git commit -m "feat(daily): Day log $DATE -$TOPICS"
+git commit -m "feat(daily): Day log $DATE - $TOPICS"
+git pull origin main --rebase  # Added this to auto-sync before pushing
 git push origin main
-
 echo "Attendance logged and pushed for $DATE."

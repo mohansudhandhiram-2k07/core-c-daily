@@ -30,6 +30,18 @@
  * D e F
  * g H i J
  */
+//----------------------------------------------------------------------------------------------------------------------------------
+/*
+ * --- Systems & Execution Notes ---
+ * Time Complexity: O(N^2)
+ * Space Complexity: O(1)
+ * Optimizations:
+ * - Utilized bitwise AND (count & 1) for parity checking to reduce CPU cycles
+ * compared to modulo division.
+ * - Consolidated state tracking into a single 'count' variable to minimize
+ * stack memory usage and register allocation overhead.
+ */
+ //---------------------------------------------------------------------------------------------------------------------------------
 
 #include<stdio.h>
 #include<stdlib.h>

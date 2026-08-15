@@ -14,3 +14,4 @@ git commit -m "feat(daily): Day log $DATE - $TOPICS"
 git pull origin main --rebase  # Added this to auto-sync before pushing
 git push origin main
 echo "Attendance logged and pushed for $DATE."
+echo "Great job... keep going!!"
